@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="Socratic repository status map">
+  <defs>
+    <pattern id="gridArchSoc" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e293b" stroke-width="0.5" stroke-opacity="0.45"/>
+    </pattern>
+    <marker id="socArrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1793d1"/>
+    </marker>
+    <marker id="socArrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e3b341"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="260" rx="12" fill="#090d16"/>
+  <rect width="880" height="260" rx="12" fill="url(#gridArchSoc)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="258.5" rx="12" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="24" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="0.8">REPOSITORY STATE // CURRENT ARTIFACTS &amp; RESERVED MILESTONE BOUNDARY</text>
+  <line x1="24" y1="38" x2="856" y2="38" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Left: Existing Files -->
+  <g transform="translate(32, 56)">
+    <text x="0" y="12" font-family="ui-monospace, monospace" font-size="10" fill="#39d353">01. PRESENT IN REPOSITORY</text>
+    <rect x="0" y="22" width="252" height="116" rx="8" fill="#111622" stroke="#39d353" stroke-width="1.2"/>
+
+    <rect x="14" y="34" width="224" height="28" rx="5" fill="#090d16" stroke="#1e293b"/>
+    <text x="24" y="52" font-family="ui-monospace, monospace" font-size="10.5" fill="#f8fafc">README.md</text>
+
+    <rect x="14" y="68" width="224" height="28" rx="5" fill="#090d16" stroke="#1e293b"/>
+    <text x="24" y="86" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">docs/assets/banner.svg</text>
+
+    <rect x="14" y="102" width="224" height="26" rx="5" fill="#090d16" stroke="#1e293b"/>
+    <text x="24" y="119" font-family="ui-monospace, monospace" font-size="10" fill="#cbd5e1">docs/assets/architecture.svg</text>
+  </g>
+
+  <path d="M 284 136 L 340 136" fill="none" stroke="#1793d1" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#socArrC)"/>
+
+  <!-- Middle: Planned Milestone Boundary -->
+  <g transform="translate(344, 56)">
+    <text x="0" y="12" font-family="ui-monospace, monospace" font-size="10" fill="#e3b341">02. RESERVED SCOPE (NOT YET COMMITTED)</text>
+    <rect x="0" y="22" width="256" height="116" rx="8" fill="#111622" stroke="#e3b341" stroke-width="1.2" stroke-dasharray="5 3"/>
+
+    <text x="16" y="46" font-family="ui-sans-serif, sans-serif" font-size="12" font-weight="700" fill="#fde68a">Pending Front-End Prototype</text>
+    <text x="16" y="65" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#94a3b8">No runtime framework, package.json,</text>
+    <text x="16" y="81" font-family="ui-sans-serif, sans-serif" font-size="10.5" fill="#94a3b8">HTML entry, or JS modules exist yet.</text>
+
+    <rect x="16" y="96" width="224" height="28" rx="5" fill="#090d16" stroke="#1e293b"/>
+    <text x="26" y="114" font-family="ui-monospace, monospace" font-size="9.5" fill="#94a3b8">Target: Web UI experimentation</text>
+  </g>
+
+  <path d="M 600 136 L 652 136" fill="none" stroke="#e3b341" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#socArrG)"/>
+
+  <!-- Right: Licensing & Git -->
+  <g transform="translate(656, 56)">
+    <text x="0" y="12" font-family="ui-monospace, monospace" font-size="10" fill="#1793d1">03. METADATA</text>
+    <rect x="0" y="22" width="192" height="116" rx="8" fill="#111622" stroke="#1793d1" stroke-width="1.2"/>
+
+    <text x="14" y="46" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#f8fafc">License: MIT</text>
+    <text x="14" y="65" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#94a3b8">Declared in README.md</text>
+    <line x1="14" y1="81" x2="178" y2="81" stroke="#1e293b"/>
+    <text x="14" y="100" font-family="ui-monospace, monospace" font-size="10" fill="#cbd5e1">Branch: main</text>
+    <text x="14" y="118" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748b">Head: a789f8f</text>
+  </g>
+
+  <rect x="32" y="206" width="816" height="32" rx="6" fill="#111622" stroke="#1e293b"/>
+  <text x="46" y="226" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">HONESTY CHECK: Source directories will appear here once prototype milestones are pushed.</text>
+</svg>
