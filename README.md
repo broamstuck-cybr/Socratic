@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="Socratic architectural banner" width="100%" />
+  <img width="100%" src=".github/atelier/cover.svg" alt="Socratic · Web UI   /   Placeholder" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-initial_placeholder-e3b341?style=flat-square&labelColor=090d16" alt="Status" />
-  <img src="https://img.shields.io/badge/scope-web_ui_prototype-1793d1?style=flat-square&labelColor=090d16" alt="Scope" />
-  <img src="https://img.shields.io/badge/license-MIT-39d353?style=flat-square&labelColor=090d16" alt="MIT License" />
+  <a href="#overview"><img src=".github/atelier/action-1.svg" width="122" alt="Overview" /></a>&nbsp;
+  <a href="#scope-and-limits"><img src=".github/atelier/action-2.svg" width="122" alt="Scope" /></a>
 </p>
+
+<sub>Initial placeholder · Web UI prototype · MIT · <a href="docs/assets/banner.svg">Original banner</a></sub>
 
 Minimal web interface prototype repository reserved for front-end UI experimentation. No application source files have been committed yet.
 
