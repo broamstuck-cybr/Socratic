@@ -2,18 +2,31 @@
   <img width="100%" src=".github/atelier/cover.svg" alt="Socratic · Web UI   /   Placeholder" />
 </p>
 
+# Socratic
+
+**A reserved space for front-end UI experiments, with documentation and concept artwork only.**
+
+`Initial placeholder · No runnable application`
+
+Start with the current repository state before looking for prerequisites or examples.
+
+**START HERE**　[What exists](#repository-state) · [File inventory](#file-structure) · [Not yet implemented](#scope-and-limits)
+
 <p align="center">
   <a href="#overview"><img src=".github/atelier/action-1.svg" width="122" alt="Overview" /></a>&nbsp;
   <a href="#scope-and-limits"><img src=".github/atelier/action-2.svg" width="122" alt="Scope" /></a>
 </p>
 
-<sub>Initial placeholder · Web UI prototype · MIT · <a href="docs/assets/banner.svg">Original banner</a></sub>
+<sub>MIT, as documented below · <a href="docs/assets/banner.svg">Original concept artwork</a></sub>
 
 Minimal web interface prototype repository reserved for front-end UI experimentation. No application source files have been committed yet.
 
 ---
 
 ## Table of Contents
+
+<details>
+<summary>Open the full section index</summary>
 
 - [Overview](#overview)
 - [Repository State](#repository-state)
@@ -22,7 +35,7 @@ Minimal web interface prototype repository reserved for front-end UI experimenta
 - [Scope and Limits](#scope-and-limits)
 - [License](#license)
 
----
+</details>
 
 ## Overview
 
@@ -30,17 +43,24 @@ Minimal web interface prototype repository reserved for front-end UI experimenta
 
 ---
 
+<img src=".github/atelier/chapter-1.svg" width="100%" alt="" />
+
 ## Repository State
 
 <p align="center">
   <img src="docs/assets/architecture.svg" alt="Socratic repository state diagram" width="100%" />
 </p>
 
+<details>
+<summary>Open the current-state diagram</summary>
+
 ```mermaid
 flowchart LR
     Repo[Socratic Repository] --> Docs[README.md + docs/assets/]
     Repo -.-> Future[Reserved Front-End Prototype Modules]
 ```
+
+</details>
 
 ---
 
@@ -65,6 +85,8 @@ cd Socratic
 
 ---
 
+<img src=".github/atelier/chapter-2.svg" width="100%" alt="" />
+
 ## Scope and Limits
 
 - Initial placeholder only; there is no `package.json`, HTML entry point, or runnable server yet.
@@ -75,3 +97,7 @@ cd Socratic
 ## License
 
 MIT
+
+---
+
+**Reference points**　[File inventory](#file-structure) · [Not yet implemented](#scope-and-limits) · [Back to top](#socratic)
