@@ -4,17 +4,19 @@
 
 # Socratic
 
-**A reserved space for front-end UI experiments, with documentation and concept artwork only.**
+A reserved space for front-end UI experiments, with documentation and concept artwork only.
 
 `Initial placeholder · No runnable application`
 
-Start with the current repository state before looking for prerequisites or examples.
+**Explore**
 
-**START HERE**　[What exists](#repository-state) · [File inventory](#file-structure) · [Not yet implemented](#scope-and-limits)
+<p>
+  <a href="#repository-state"><img src=".github/atelier/waypoint-1.svg" width="134" alt="What exists" /></a>&nbsp;
+  <a href="#file-structure"><img src=".github/atelier/waypoint-2.svg" width="134" alt="File inventory" /></a>
+</p>
 
-<p align="center">
-  <a href="#overview"><img src=".github/atelier/action-1.svg" width="122" alt="Overview" /></a>&nbsp;
-  <a href="#scope-and-limits"><img src=".github/atelier/action-2.svg" width="122" alt="Scope" /></a>
+<p>
+  <a href="#scope-and-limits"><img src=".github/atelier/waypoint-3.svg" width="134" alt="Not yet implemented" /></a>
 </p>
 
 <sub>MIT, as documented below · <a href="docs/assets/banner.svg">Original concept artwork</a></sub>
@@ -100,4 +102,4 @@ MIT
 
 ---
 
-**Reference points**　[File inventory](#file-structure) · [Not yet implemented](#scope-and-limits) · [Back to top](#socratic)
+<p><a href="#socratic"><img src=".github/atelier/marginalia.svg" width="134" alt="Back to top" /></a></p>
